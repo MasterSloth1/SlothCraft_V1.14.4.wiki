@@ -3,6 +3,8 @@
 
 [[/images/bacon recipe.png|Alt text for Bacon]]
 
+![jgffjg](/images/bacon recipe.png)
+
 ## Gear's maker Block
 
 add 4 or more ingots, gems or dusts into the top left slot.
