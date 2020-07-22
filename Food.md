@@ -9,26 +9,26 @@ nom nom nom
 ### * Banana
 ![Banana recipe](Images/banana_recipe.png)
 
-* Cheese
+### * Cheese
 ![Cheese recipe](Images/cheese_recipe.png)
 
-* Dough
+### * Dough
 ![Dough recipe](Images/dough_recipe.png)
 
-* Flour
+### * Flour
 ![Flour recipe](Images/flour_recipe.png)
 
-* Butter
+### * Butter
 ![Butter  recipe](Images/butter_recipe.png)
 
-* Cream
+### * Cream
 ![Cream recipe](Images/cream_recipe.png)
 
-* Salt
+### * Salt
 ![Salt recipe](Images/salt_recipe.png)
 
-* Mince
+### * Mince
 ![Mince recipe](Images/mince_recipe.png)
 
-* PIE!!!
+### * PIE!!!
 ![Pie recipe](Images/pie_recipe.png)
