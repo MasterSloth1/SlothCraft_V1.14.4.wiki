@@ -1,6 +1,6 @@
 nom nom nom
 
-* Bacon
+* Bacon 
 ![bacon recipe](Images/bacon_recipe.png)
 
 * Orange
