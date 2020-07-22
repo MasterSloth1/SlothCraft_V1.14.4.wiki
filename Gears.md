@@ -1,10 +1,6 @@
 ## Wood, Flint and the Stone Gear Recipe's can be found here.
 ### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
 
-[[/images/bacon recipe.png|Alt text for Bacon]]
-
-![jgffjg](images/bacon_recipe.png)
-
 ## Gear's maker Block
 
 add 4 or more ingots, gems or dusts into the top left slot.
