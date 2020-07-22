@@ -3,7 +3,7 @@
 
 [[/images/bacon recipe.png|Alt text for Bacon]]
 
-![jgffjg](/images/bacon recipe.png)
+![jgffjg](/images/bacon_recipe.png)
 
 ## Gear's maker Block
 
