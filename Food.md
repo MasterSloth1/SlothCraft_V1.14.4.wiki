@@ -1,12 +1,12 @@
 nom nom nom
 
-* Bacon 
+### * Bacon 
 ![bacon recipe](Images/bacon_recipe.png)
 
-* Orange
+### * Orange
 ![Orange recipe](Images/orange_recipe.png)
 
-* Banana
+### * Banana
 ![Banana recipe](Images/banana_recipe.png)
 
 * Cheese
