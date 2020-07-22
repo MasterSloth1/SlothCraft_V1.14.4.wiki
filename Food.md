@@ -10,7 +10,7 @@ nom nom nom
 ![Banana recipe](Images/banana_recipe.png)
 
 ### * Cheese
-![Cheese recipe](Images/Cheese_recipe.png)
+![Cheese recipe](Images/cheese_recipe.png)
 
 ### * Dough
 ![Dough recipe](Images/dough_recipe.png)
