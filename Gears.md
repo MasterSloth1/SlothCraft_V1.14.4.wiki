@@ -1,4 +1,4 @@
-![bacon](images/bacon.png)## Wood, Flint and the Stone Gear Recipe's can be found here.
+## Wood, Flint and the Stone Gear Recipe's can be found here.
 ### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
 
 
