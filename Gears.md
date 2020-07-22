@@ -1,8 +1,8 @@
 ## Wood, Flint and the Stone Gear Recipe's can be found here.
 ### [Low tier Gear Recipe's](https://www.curseforge.com/minecraft/mc-mods/slothcraft/screenshots)
 
-## Gear's maker Block
-
+### Gear's maker Block
+![Gear's Maker recipe](Images/gears_maker_recipe.png)
 add 4 or more ingots, gems or dusts into the top left slot.
 add 1 or more stone gears into the bottom left slot.
 add the gear mold into the middle slot.
