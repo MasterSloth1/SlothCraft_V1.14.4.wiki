@@ -1,4 +1,4 @@
-# <details>
+<details>
 <summary>Staff's</summary>
 <br>
 ### Fire Staff
