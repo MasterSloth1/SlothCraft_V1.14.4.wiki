@@ -3,6 +3,12 @@ nom nom nom
 ### * Bacon 
 ![bacon recipe](Images/bacon_recipe.png)
 
+### * Knife
+![Knife recipe](Images/knife_recipe.png)
+
+### * Whisk
+![Whisk recipe](Images/whisk_recipe.png)
+
 ### * Orange
 ![Orange recipe](Images/orange_recipe.png)
 
