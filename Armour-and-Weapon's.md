@@ -1,6 +1,6 @@
 <details>
 <summary>
-_Staff's_
+<font size="5" color="#FE6C00"> Staff's
 </summary>
 <br>
 ### Fire Staff
