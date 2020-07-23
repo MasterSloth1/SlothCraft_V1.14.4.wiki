@@ -3,6 +3,7 @@
 <font size="7" color="#fe6c00">Font size 7 and Green color</font></p>
 </summary>
 <br>
+
 ### Fire Staff
 ![Fire Staff recipe](Images/fire_staff_recipe.png)
 
