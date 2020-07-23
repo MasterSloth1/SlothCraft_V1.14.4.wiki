@@ -1,10 +1,7 @@
 nom nom nom
 
 ### * Bacon 
-![bacon recipe](Images/bacon_recipe.png)
-
-### * Knife
-![Knife recipe](Images/knife_recipe.png)
+![bacon recipe](Images/bacon_recipe.png
 
 ### * Whisk
 ![Whisk recipe](Images/whisk_recipe.png)
@@ -29,6 +26,9 @@ nom nom nom
 
 ### * Cream
 ![Cream recipe](Images/cream_recipe.png)
+
+### * Knife
+![Knife recipe](Images/knife_recipe.png)
 
 ### * Salt
 ![Salt recipe](Images/salt_recipe.png)
