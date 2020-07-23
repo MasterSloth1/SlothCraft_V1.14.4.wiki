@@ -1,7 +1,7 @@
 nom nom nom
 
 ### * Bacon 
-![bacon recipe](Images/bacon_recipe.png
+![bacon recipe](Images/bacon_recipe.png)
 
 ### * Whisk
 ![Whisk recipe](Images/whisk_recipe.png)
