@@ -1,5 +1,7 @@
 <details>
-<summary># Staff's</summary>
+<summary>
+# Staff's
+</summary>
 <br>
 ### Fire Staff
 ![Fire Staff recipe](Images/fire_staff_recipe.png)
