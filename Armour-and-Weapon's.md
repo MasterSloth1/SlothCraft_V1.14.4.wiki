@@ -1,6 +1,6 @@
 <details>
 <summary>
-<h1 style="background-color:Tomato;">Staff's</h1>
+<h1>Staff's</h1>
 </summary>
 <br>
 
