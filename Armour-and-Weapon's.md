@@ -1,6 +1,4 @@
-<details>
-<summary>
-<h3>Staff's</h3>
+<details><summary><h3>Staff's</h3>
 </summary>
 <br>
 
